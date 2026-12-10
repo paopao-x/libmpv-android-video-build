@@ -54,7 +54,7 @@ the original audio cache. encoders-gpl enables all muxers, filters and BSFs.
 
 ## Prebuilt artifacts
 
-Release tags `v<upstream>-mediaio.<n>` on `xweiba/libmpv-android-video-build`
+Release tags `v<upstream>-mediaio.<n>` on `paopao-x/libmpv-android-video-build`
 carry `default-<abi>.jar` plus `SHA256SUMS`; the same files are mirrored under
 `prebuilt/<tag>/` for raw.githubusercontent.com consumption by media-kit.
 
